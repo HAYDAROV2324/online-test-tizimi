@@ -1,0 +1,19 @@
+packages:
+  "framer-motion": "For smooth page transitions and micro-interactions"
+  "react-hook-form": "For robust form state management"
+  "@hookform/resolvers": "For Zod form validation integration"
+  "clsx": "Utility for constructing className strings conditionally"
+  "tailwind-merge": "Utility to merge Tailwind classes without style conflicts"
+  "date-fns": "For formatting created dates beautifully"
+
+images:
+  - path: "artifacts/online-test/public/images/auth-bg.png"
+    description: "Soft gradient mesh in pastel blue and white, clean professional educational vibe, abstract"
+    aspect_ratio: "16:9"
+  - path: "artifacts/online-test/public/images/hero-bg.png"
+    description: "Abstract clean minimal educational geometric background in soft blue and indigo tones, bright and uplifting"
+    aspect_ratio: "16:9"
+
+notes:
+  - Auth token is managed via localStorage and injected via a global fetch interceptor.
+  - Orval generated React Query hooks from @workspace/api-client-react are used for all API communication.
